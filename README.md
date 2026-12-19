@@ -1,5 +1,5 @@
 # Riff2Tab
-# Riff2Tab is an AI model that converts uploaded guitar audio into playable ASCII tablature and MIDI for other string # instruments and keyboard, using source separation (demucs), pitch transcription (basic-pitch), and a playability    # optimizer.
+# Riff2Tab is an AI model that converts uploaded guitar audio into playable ASCII tablature and MIDI for other string instruments and keyboard, using source separation (demucs), pitch transcription (basic-pitch), and a playability optimizer.
 # The packages below declare support for Python 3.10+; 3.10 and 3.11 were not tested.
 #
 #   pip install -r requirements.txt
